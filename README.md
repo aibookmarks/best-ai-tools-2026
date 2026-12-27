@@ -41,6 +41,7 @@ https://aibookmarks.net
 - ChatGPT  
 - Claude  
 - Jasper  
+- [Sofia](https://www.sofia-post.com/en) — Drafts social captions from photos and short WhatsApp messages.
 
 ## 💻 AI Coding Tools
 - GitHub Copilot  
